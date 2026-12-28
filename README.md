@@ -9,7 +9,9 @@ In 2014 a duplicated `goto` in Apple's TLS code skipped a signature check
 bug of the same family. Work only on this code.
 
 ## Setup
-Create your own copy from the template repository, open it in Codespaces and run:
+Create your own copy from the template repository and open it in Codespaces. The
+first start takes a few minutes. If asked whether you trust the folder, choose
+Trust Folder & Continue. Then run:
 
     make test
 

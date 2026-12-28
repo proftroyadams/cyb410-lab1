@@ -1,0 +1,7 @@
+# Build and coverage output
+test_release
+cov
+*.o
+*.gcda
+*.gcno
+*.gcov
