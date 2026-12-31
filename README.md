@@ -46,5 +46,6 @@ In `WRITEUP.md`, in your own words (about 250 words):
 3. Which one practice would you require on a team, and what would it not catch?
 
 ## Submit in Canvas
-A zip of `release.c`, `test_release.c` and `WRITEUP.md`, and the link to your
-repository. If you used generative AI, name the tool and say how you used it.
+A zip of `release.c`, `test_release.c` and `WRITEUP.md`. The zip is what gets
+graded; a link to your repository is optional. If you used generative AI, name
+the tool and say how you used it.

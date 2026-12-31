@@ -1,7 +1,7 @@
 # Lab 1 write-up
 
 Name:
-Repository link:
+Repository link (optional):
 Generative AI used (tool and how), or "none":
 
 ## Part 1: failing output
