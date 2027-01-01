@@ -50,3 +50,18 @@ In `WRITEUP.md`, in your own words (about 250 words):
 A zip of `release.c`, `test_release.c` and `WRITEUP.md`. The zip is what gets
 graded; a link to your repository is optional. If you used generative AI, name
 the tool and say how you used it.
+
+To make the zip and hand it in:
+
+1. Save your files. In the Terminal panel of your codespace, run the command
+   below. If you don't see the panel, press Ctrl+`.
+
+       zip lab1.zip release.c test_release.c WRITEUP.md
+
+2. In the file list on the left, right-click `lab1.zip` and choose Download.
+3. Open Lab 1 in Canvas, select Start Assignment, upload `lab1.zip` and select
+   Submit Assignment.
+
+If you change a file after this, run the command again and download the new zip.
+Don't use Download ZIP on the GitHub website. It gives you the whole repository,
+not these three files.
